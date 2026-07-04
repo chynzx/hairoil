@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naluré Hair Oil | Premium 100% Organic Botanical Hair Elixir</title>
+  <meta name="description"
+    content="Nourish your hair with Naluré Hair Oil. A luxurious blend of Sacha Inchi, Jojoba, Argan, Vitamin E, and Lavender. Customize your bottle size (10ml, 30ml, 50ml) and find your perfect routine.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="header-container">
+      <a href="#" class="logo" id="header-logo">
+        <span class="logo-text">Naluré</span>
+        <span class="logo-subtext">HAIR OIL</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#ingredients" class="nav-link">Formula Explorer</a>
+        <a href="#benefits" class="nav-link">Scientific Benefits</a>
+        <a href="#quiz" class="nav-link">Routine Advisor</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#ingredients" class="btn btn-secondary nav-cta-btn" id="nav-cta-shop">Customize Bottle</a>
+      </div>
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title"><span class="text-gradient">Something good</span> for your hair</h1>
+        <p class="hero-description">
+          An organic, cold-pressed elixir crafted to restore, strengthen, and illuminate. Hand-blended with Sacha Inchi,
+          Argan, and Jojoba oils to deliver intense nourishment without the weight.
+        </p>
+
+
+        <div class="hero-cta-group">
+          <a href="#ingredients" class="btn btn-primary" id="hero-primary-cta">Explore The Blend</a>
+          <a href="#quiz" class="btn btn-outline" id="hero-secondary-cta">Take Hair Quiz</a>
+        </div>
+
+        <div class="hero-features">
+          <div class="feature-tag"><span class="bullet">✓</span> 100% Organic</div>
+          <div class="feature-tag"><span class="bullet">✓</span> Silicone-Free</div>
+          <div class="feature-tag"><span class="bullet">✓</span> Cruelty-Free</div>
+        </div>
+      </div>
+
+      <div class="hero-image-container">
+        <div class="hero-image-bg-glow"></div>
+        <div class="hero-image-card">
+          <img src="assets/hero_bottle.png" alt="Naluré Hair Oil Premium Dropper Bottle Mockup" class="hero-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value & Badges Section -->
+  <section class="trust-badges-section">
+    <div class="badges-container">
+      <div class="badge-item">
+        <div class="badge-icon">🌿</div>
+        <h3>Cold-Pressed</h3>
+        <p>Retains maximum nutritional value and bio-active compounds.</p>
+      </div>
+      <div class="badge-item">
+        <div class="badge-icon">💧</div>
+        <h3>Lightweight</h3>
+        <p>Absorbs instantly. Leaves hair silky, never greasy.</p>
+      </div>
+      <div class="badge-item">
+        <div class="badge-icon">🔬</div>
+        <h3>Science-Backed</h3>
+        <p>Formulated around sebum-mimicking botanical oils.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Formula Explorer Section -->
+  <section class="ingredients-section" id="ingredients">
+    <div class="section-header">
+      <h2 class="section-title">Interactive Formula Explorer</h2>
+      <p class="section-subtitle">Select your preferred bottle size and explore the exact volume and function of our 5
+        organic ingredients.</p>
+    </div>
+
+    <div class="explorer-container">
+      <!-- Left: Interactive Visual Bottle Blender -->
+      <div class="explorer-visual">
+        <div class="size-selector-wrap">
+          <label class="size-label">Select Bottle Size:</label>
+          <div class="size-toggle-buttons" id="size-selector">
+            <button class="size-btn" data-size="10" id="btn-size-10">10 ml <span class="size-desc">Travel
+                Size</span></button>
+            <button class="size-btn active" data-size="30" id="btn-size-30">30 ml <span
+                class="size-desc">Signature</span></button>
+            <button class="size-btn" data-size="50" id="btn-size-50">50 ml <span class="size-desc">Value
+                Size</span></button>
+          </div>
+        </div>
+
+        <!-- The Interactive Bottle Graphic -->
+        <div class="bottle-wrapper">
+          <div class="bottle-dropper">
+            <div class="dropper-cap"></div>
+            <div class="dropper-bulb"></div>
+            <div class="dropper-glass">
+              <div class="dropper-liquid-glow" id="dropper-glow"></div>
+            </div>
+          </div>
+
+          <div class="bottle-body">
+            <!-- Bottle Neck -->
+            <div class="bottle-neck"></div>
+
+            <!-- Bottle Content Area (Contains Liquid Layers) -->
+            <div class="bottle-fluid-container" id="bottle-liquid">
+              <!-- Layers rendered dynamically or styled via height percentages -->
+              <!-- Sacha Inchi Oil layer (50%) -->
+              <div class="liquid-layer layer-sacha" data-ingredient="sacha" style="height: 50%;">
+                <div class="wave"></div>
+                <span class="layer-label">Sacha Inchi Oil (50%)</span>
+              </div>
+
+              <!-- Jojoba Oil layer (20%) -->
+              <div class="liquid-layer layer-jojoba" data-ingredient="jojoba" style="height: 20%;">
+                <div class="wave"></div>
+                <span class="layer-label">Jojoba Oil (20%)</span>
+              </div>
+
+              <!-- Argan Oil layer (20%) -->
+              <div class="liquid-layer layer-argan" data-ingredient="argan" style="height: 20%;">
+                <div class="wave"></div>
+                <span class="layer-label">Argan Oil (20%)</span>
+              </div>
+
+              <!-- Vitamin E layer (5%) -->
+              <div class="liquid-layer layer-vite" data-ingredient="vite" style="height: 5%;">
+                <div class="wave"></div>
+                <span class="layer-label">Vitamin E (5%)</span>
+              </div>
+
+              <!-- Lavender Essential Oil layer (5%) -->
+              <div class="liquid-layer layer-lavender" data-ingredient="lavender" style="height: 5%;">
+                <div class="wave"></div>
+                <span class="layer-label">Lavender Oil (5%)</span>
+              </div>
+            </div>
+
+            <!-- Bottle Reflection Overlay -->
+            <div class="bottle-reflection"></div>
+            <!-- Glass Bottle Border -->
+            <div class="bottle-glass-edges"></div>
+            <!-- Dynamic Label -->
+            <div class="bottle-label">
+              <span class="label-brand">Naluré</span>
+              <span class="label-product">Hair Oil</span>
+              <span class="label-ml-display" id="label-ml-text">30 ml</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="bottle-instruction">💡 Hover or tap on the bottle layers or ingredients to reveal details</p>
+      </div>
+
+      <!-- Right: Controls & Details Panel -->
+      <div class="explorer-details">
+        <div class="recipe-card">
+          <h3 class="recipe-title">Your Naluré Blend Formula</h3>
+          <div class="recipe-volume-summary">
+            <span>Total Bottle Volume:</span>
+            <strong id="summary-total-vol">30 ml</strong>
+          </div>
+
+          <!-- Ingredient List Interactive Elements -->
+          <div class="ingredient-list">
+
+            <!-- Sacha Inchi -->
+            <div class="ingredient-card active" data-target="sacha" id="card-sacha">
+              <div class="ingredient-card-header">
+                <img src="assets/sacha_inchi.png" alt="Sacha Inchi seeds and oil" class="ing-thumb">
+                <div class="ing-name-wrap">
+                  <h4 class="ing-name">Sacha Inchi Oil</h4>
+                  <span class="ing-role">Deep Nourishment & Repair</span>
+                </div>
+                <div class="ing-amount" id="amt-sacha">15 ml</div>
+              </div>
+              <div class="ingredient-card-body">
+                <p>Derived from the Peruvian Amazon, this exceptionally rich oil contains 93% unsaturated fatty acids
+                  (Omega-3, 6, 9). It deeply penetrates the hair shaft, restoring damaged scales and restoring
+                  elasticity.</p>
+                <div class="ing-percentage-pill">50% of formula</div>
+              </div>
+            </div>
+
+            <!-- Jojoba -->
+            <div class="ingredient-card" data-target="jojoba" id="card-jojoba">
+              <div class="ingredient-card-header">
+                <img src="assets/jojoba.png" alt="Jojoba seeds and oil" class="ing-thumb">
+                <div class="ing-name-wrap">
+                  <h4 class="ing-name">Jojoba Oil</h4>
+                  <span class="ing-role">Scalp Protection & Shine</span>
+                </div>
+                <div class="ing-amount" id="amt-jojoba">6 ml</div>
+              </div>
+              <div class="ingredient-card-body">
+                <p>Highly compatible with human sebum, Jojoba oil forms a natural protective barrier on the hair shaft
+                  and scalp. It regulates scalp oiliness while delivering spectacular, lightweight shine.</p>
+                <div class="ing-percentage-pill">20% of formula</div>
+              </div>
+            </div>
+
+            <!-- Argan -->
+            <div class="ingredient-card" data-target="argan" id="card-argan">
+              <div class="ingredient-card-header">
+                <img src="assets/argan.png" alt="Argan nuts and oil" class="ing-thumb">
+                <div class="ing-name-wrap">
+                  <h4 class="ing-name">Argan Oil</h4>
+                  <span class="ing-role">Frizz Control & Heat Shield</span>
+                </div>
+                <div class="ing-amount" id="amt-argan">6 ml</div>
+              </div>
+              <div class="ingredient-card-body">
+                <p>Commonly referred to as 'Liquid Gold', Argan oil is loaded with Vitamin E and antioxidants. It tames
+                  flyaways, seals split ends, and protects hair from heat styling and UV damage.</p>
+                <div class="ing-percentage-pill">20% of formula</div>
+              </div>
+            </div>
+
+            <!-- Vitamin E -->
+            <div class="ingredient-card" data-target="vite" id="card-vite">
+              <div class="ingredient-card-header">
+                <div class="ing-thumb-placeholder">💧</div>
+                <div class="ing-name-wrap">
+                  <h4 class="ing-name">Vitamin E (Tocopherol)</h4>
+                  <span class="ing-role">Follicle Strength & Anti-Oxidant</span>
+                </div>
+                <div class="ing-amount" id="amt-vite">1.5 ml</div>
+              </div>
+              <div class="ingredient-card-body">
+                <p>A powerful antioxidant that shields hair follicles from environmental stress. It stimulates healthy
+                  micro-circulation in the scalp to support strong, healthy hair growth.</p>
+                <div class="ing-percentage-pill">5% of formula</div>
+              </div>
+            </div>
+
+            <!-- Lavender -->
+            <div class="ingredient-card" data-target="lavender" id="card-lavender">
+              <div class="ingredient-card-header">
+                <img src="assets/lavender.png" alt="Lavender flowers and oil" class="ing-thumb">
+                <div class="ing-name-wrap">
+                  <h4 class="ing-name">Lavender Essential Oil</h4>
+                  <span class="ing-role">Soothing Scent & Scalp Health</span>
+                </div>
+                <div class="ing-amount" id="amt-lavender">25-30 drops</div>
+              </div>
+              <div class="ingredient-card-body">
+                <p>Provides a serene, relaxing aromatherapy experience. Lavender oil also boasts antimicrobial
+                  properties, comforting itchy scalps and preventing dandruff build-up.</p>
+                <div class="ing-percentage-pill">~5% of formula</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Checkout Details -->
+          <div class="pricing-summary-card">
+            <div class="pricing-row">
+              <span>Naluré Blend <span id="checkout-size-text">30ml</span></span>
+              <span class="price-val" id="checkout-price">Rp69.999</span>
+            </div>
+            <p class="pricing-subtext">Freshly blended & bottled in amber glass to protect formula potency.</p>
+            <button class="btn btn-primary btn-block" id="btn-add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scientific Benefits Section -->
+  <section class="benefits-section" id="benefits">
+    <div class="section-header">
+      <h2 class="section-title">Scientific Benefits</h2>
+      <p class="section-subtitle">How Naluré transforms your hair health at a molecular level.</p>
+    </div>
+
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-card-icon">🧬</div>
+        <h3>Deep Lipid Repair</h3>
+        <p>The high Omega-3 content in Sacha Inchi fills in micro-gaps in the hair cuticles, locking in moisture and
+          preventing breakage.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-card-icon">🛡️</div>
+        <h3>Natural Sebum Mimicry</h3>
+        <p>Jojoba oil chemically mirrors the scalp's natural oils. This tricks the scalp into balancing sebum
+          production—no more oily roots.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-card-icon">🔥</div>
+        <h3>Heat & UV Protection</h3>
+        <p>Argan oil creates an ultra-thin thermal barrier that insulates the hair shaft against temperatures up to
+          230°C (450°F).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Routine Advisor (Quiz) -->
+  <section class="quiz-section" id="quiz">
+    <div class="quiz-container">
+      <div class="quiz-intro" id="quiz-intro-screen">
+        <span class="quiz-accent">Interactive Advisor</span>
+        <h2 class="quiz-title">Find Your Personalized Naluré Routine</h2>
+        <p class="quiz-desc">Answer 3 simple questions and let our algorithm structure the ideal application frequency
+          and volume for your unique hair goals.</p>
+        <button class="btn btn-primary" id="btn-start-quiz">Start Routine Advisor</button>
+      </div>
+
+      <!-- Quiz Questions Window (Hidden initially via JS/CSS class) -->
+      <div class="quiz-window hidden" id="quiz-questions-screen">
+        <!-- Progress bar -->
+        <div class="quiz-progress-bar">
+          <div class="progress-fill" id="quiz-progress-fill" style="width: 33%;"></div>
+        </div>
+
+        <div class="quiz-question-box" id="quiz-question-container">
+          <!-- Dynamically populated via JS -->
+          <h3 class="question-title" id="question-text">Question 1: What is your primary hair concern?</h3>
+          <div class="quiz-options" id="quiz-options-container">
+            <!-- Example options -->
+            <button class="quiz-opt-btn" data-val="frizz">Frizzy & Unruly Hair</button>
+            <button class="quiz-opt-btn" data-val="dry">Dry & Damaged Ends</button>
+            <button class="quiz-opt-btn" data-val="scalp">Scalp Flakiness / Slow Growth</button>
+            <button class="quiz-opt-btn" data-val="dull">Dull & Lackluster Shine</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quiz Results Window (Hidden initially) -->
+      <div class="quiz-results hidden" id="quiz-results-screen">
+        <div class="results-badge">✨ Your Custom Routine</div>
+        <h3 class="results-headline" id="results-headline">Deep Nourishment & Split-End Seal</h3>
+
+        <div class="routine-steps-container">
+          <div class="routine-step">
+            <span class="step-num">1</span>
+            <div>
+              <strong>Application Method</strong>
+              <p id="routine-step-1">Warm 3-4 drops in your palms and apply onto damp mid-lengths to ends after washing.
+              </p>
+            </div>
+          </div>
+          <div class="routine-step">
+            <span class="step-num">2</span>
+            <div>
+              <strong>Scalp Treatment</strong>
+              <p id="routine-step-2">Massage 1 full dropper into the scalp once a week, 30 minutes before shampooing.
+              </p>
+            </div>
+          </div>
+          <div class="routine-step">
+            <span class="step-num">3</span>
+            <div>
+              <strong>Pro Tip for Your Goal</strong>
+              <p id="routine-step-3">Use Naluré as a thermal protectant. Lightly apply 2 drops before blow-drying to
+                shield strands.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button class="btn btn-secondary" id="btn-restart-quiz">Retake Advisor</button>
+          <a href="#ingredients" class="btn btn-primary" id="btn-results-shop">Customize My Bottle</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FAQ Section (Accordion) -->
+  <section class="faq-section" id="faq">
+    <div class="section-header">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Got questions about Naluré? We've got answers.</p>
+    </div>
+
+    <div class="faq-container">
+
+      <div class="faq-item" id="faq-1">
+        <button class="faq-trigger">
+          <span>Will Naluré Hair Oil make my hair greasy?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p>No. Naluré is specifically formulated with fast-absorbing, dry-touch botanical oils. Jojoba oil mirrors
+            your scalp's natural sebum, ensuring it blends seamlessly and balances oil production instead of sitting on
+            top of the strand.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-2">
+        <button class="faq-trigger">
+          <span>How often should I use the oil?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p>For best results, use 2-3 drops on damp hair after washing to seal in moisture and protect from heat. For
+            deep scalp nourishment, apply a dropper-full to your scalp once a week as a pre-shampoo treatment. You can
+            also use our interactive <strong>Routine Advisor</strong> above to get a personalized recommendation!</p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-3">
+        <button class="faq-trigger">
+          <span>Can I use Naluré on fine or thin hair?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p>Absolutely. Because our formulation does not contain heavy silicones, it won't weigh down fine strands.
+            Simply adjust your dose—1-2 drops is typically perfect for fine hair types to achieve beautiful gloss and
+            frizz control.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-4">
+        <button class="faq-trigger">
+          <span>Is this oil safe for color-treated or chemically-processed hair?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p>Yes. Naluré is 100% organic, sulfate-free, silicone-free, and paraben-free. The antioxidants in Vitamin E
+            and Argan oil help defend color from fading due to UV radiation and wash-out.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" id="faq-5">
+        <button class="faq-trigger">
+          <span>What is the shelf life of the Naluré Hair Oil?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p>Our oils are cold-pressed and bottled in UV-protective amber glass. Together with the natural preservative
+            qualities of Vitamin E, Naluré has a shelf life of 18 months from the blending date printed on the bottom of
+            the bottle.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Final Call to Action -->
+  <section class="cta-banner">
+    <div class="cta-container">
+      <div class="cta-inner">
+        <h2>Experience the Naluré Glow Today</h2>
+        <p>Unlock soft, shiny, and strong hair with our cold-pressed, botanical blend. Start with a size that fits your
+          routine.</p>
+        <a href="#ingredients" class="btn btn-secondary btn-large">Customize Your Bottle Size</a>
+        <div class="cta-guarantees">
+          <span>🛡️ 30-Day Money-Back Guarantee</span>
+          <span>✈️ Fast Global Shipping</span>
+          <span>🔒 Secured Checkout</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand-col">
+        <a href="#" class="logo">
+          <span class="logo-text">Naluré</span>
+          <span class="logo-subtext">HAIR OIL</span>
+        </a>
+        <p class="footer-brand-desc">Premium botanical oils hand-crafted for optimal hair health, nourishment, and
+          shine.</p>
+        <div class="footer-socials">
+          <!-- Minimal social icons -->
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="Pinterest">📌</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Explore</h4>
+        <a href="#ingredients">Formula Explorer</a>
+        <a href="#benefits">Science & Benefits</a>
+        <a href="#quiz">Routine Advisor</a>
+        <a href="#testimonials">Reviews</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Company</h4>
+        <a href="#">Our Story</a>
+        <a href="#">Sourcing Practices</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h4>Join the Naluré Circle</h4>
+        <p>Receive hair care rituals, organic beauty tips, and 10% off your first order.</p>
+        <form class="newsletter-form" id="newsletter-form"
+          onsubmit="event.preventDefault(); alert('Thank you for joining!');">
+          <input type="email" placeholder="Your Email Address" required class="newsletter-input" id="newsletter-email">
+          <button type="submit" class="btn btn-primary newsletter-btn" id="newsletter-submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Naluré Hair Care. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of
+          Service</a></p>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
